@@ -1,0 +1,13 @@
+<web-app>
+
+  <servlet>
+    <servlet-name>order</servlet-name>
+    <servlet-class>OrderServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>order</servlet-name>
+    <url-pattern>/order</url-pattern>
+  </servlet-mapping>
+
+</web-app>

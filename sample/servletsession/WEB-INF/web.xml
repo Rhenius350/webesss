@@ -1,0 +1,26 @@
+<web-app>
+  <servlet>
+    <servlet-name>logSer</servlet-name>
+    <servlet-class>logSer</servlet-class>
+ </servlet>
+ <servlet-mapping>
+    <servlet-name>logSer</servlet-name>
+    <url-pattern>/login</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>mainsr</servlet-name>
+    <servlet-class>mainsr</servlet-class>
+ </servlet>
+ <servlet-mapping>
+    <servlet-name>mainsr</servlet-name>
+    <url-pattern>/main</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>logoSer</servlet-name>
+    <servlet-class>logoSer</servlet-class>
+ </servlet>
+ <servlet-mapping>
+    <servlet-name>logoSer</servlet-name>
+    <url-pattern>/logout</url-pattern>
+</servlet-mapping>
+</web-app>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Order System</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 12px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: darkgreen;
+        }
+
+        .total {
+            font-weight: bold;
+            color: red;
+            text-align: center;
+        }
+    </style>
+
+    <script>
+        function calculateTotal() {
+            let price = {
+                "Pizza": 200,
+                "Burger": 100,
+                "Biryani": 150
+            };
+
+            let item = document.getElementById("food").value;
+            let qty = document.getElementById("qty").value;
+
+            let total = price[item] * qty;
+
+            document.getElementById("total").innerHTML = "Total: ₹" + total;
+        }
+    </script>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🍔 Online Food Order</h2>
+
+    <form action="order" method="post">
+
+        <label>Name</label>
+        <input type="text" name="name" required>
+
+        <label>Phone</label>
+        <input type="text" name="phone" required>
+
+        <label>Address</label>
+        <input type="text" name="address" required>
+
+        <label>Select Food</label>
+        <select name="food_item" id="food" onchange="calculateTotal()">
+            <option>Pizza</option>
+            <option>Burger</option>
+            <option>Biryani</option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" id="qty" name="quantity" value="1" onchange="calculateTotal()" required>
+
+        <p id="total" class="total">Total: ₹0</p>
+
+        <input type="submit" value="Place Order" class="btn">
+
+    </form>
+</div>
+
+</body>
+</html>

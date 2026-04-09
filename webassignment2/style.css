@@ -1,0 +1,127 @@
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#1d2671,#c33764);
+margin:0;
+padding:0;
+}
+
+.container{
+width:600px;
+margin:60px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+text-align:center;
+}
+
+h2{
+margin-bottom:20px;
+color:#333;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"]{
+width:90%;
+padding:12px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+/* Buttons */
+button{
+padding:12px 20px;
+background:#1d2671;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0f1450;
+}
+
+/* Links */
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#28a745;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin-top:15px;
+}
+
+.logout{
+display:inline-block;
+padding:10px 20px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin-left:10px;
+}
+
+/* Card */
+.card{
+background:#f4f4f4;
+padding:20px;
+border-radius:8px;
+}
+
+/* Question Box */
+.question-box{
+text-align:left;
+margin:25px 0;
+padding:20px;
+background:#f9f9f9;
+border-radius:8px;
+}
+
+/* FIXED OPTION ALIGNMENT */
+.question-box label{
+display:flex;
+align-items:center;
+gap:10px;
+padding:10px;
+margin:8px 0;
+background:#ffffff;
+border-radius:6px;
+border:1px solid #ddd;
+cursor:pointer;
+transition:0.2s;
+}
+
+/* Hover effect */
+.question-box label:hover{
+background:#eef2ff;
+border-color:#1d2671;
+}
+
+/* Radio button spacing */
+.question-box input[type="radio"]{
+margin:0;
+}
+
+/* Answer Box */
+.answer-box{
+background:#f1f1f1;
+padding:15px;
+margin:10px 0;
+border-radius:6px;
+text-align:left;
+}
+
+/* Correct answer */
+.correct{
+color:green;
+font-weight:bold;
+}
+
+/* Error */
+.error{
+color:red;
+}

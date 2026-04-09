@@ -1,0 +1,155 @@
+Project Folder
+form-validation-servlet
+Files Required
+index.html
+ValidateServlet.java
+web.xml
+Project Structure
+form-validation-servlet/
+   index.html
+   WEB-INF/
+       web.xml
+       classes/
+           ValidateServlet.java
+Program
+File 1: index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+</head>
+
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="validate" method="post">
+
+Name:
+<input type="text" name="name">
+<br><br>
+
+Email:
+<input type="text" name="email">
+<br><br>
+
+Age:
+<input type="number" name="age">
+<br><br>
+
+Password:
+<input type="password" name="password">
+<br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
+File 2: ValidateServlet.java
+import java.io.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+
+public class ValidateServlet extends HttpServlet {
+
+public void doPost(HttpServletRequest request,
+HttpServletResponse response)
+throws ServletException, IOException {
+
+response.setContentType("text/html");
+PrintWriter out = response.getWriter();
+
+String name = request.getParameter("name");
+String email = request.getParameter("email");
+String ageStr = request.getParameter("age");
+String password = request.getParameter("password");
+
+boolean valid = true;
+
+out.println("<h2>Form Validation Result</h2>");
+
+if(name == null || name.trim().equals("")){
+out.println("Name cannot be empty <br>");
+valid = false;
+}
+
+if(email == null || !email.contains("@")){
+out.println("Invalid Email <br>");
+valid = false;
+}
+
+int age = 0;
+
+try{
+age = Integer.parseInt(ageStr);
+if(age <= 0){
+out.println("Age must be greater than 0 <br>");
+valid = false;
+}
+}
+catch(Exception e){
+out.println("Invalid Age <br>");
+valid = false;
+}
+
+if(password == null || password.length() < 5){
+out.println("Password must be at least 5 characters <br>");
+valid = false;
+}
+
+if(valid){
+out.println("<h3>Registration Successful</h3>");
+out.println("Name: " + name + "<br>");
+out.println("Email: " + email + "<br>");
+out.println("Age: " + age + "<br>");
+}
+
+}
+}
+File 3: web.xml
+<web-app>
+
+<servlet>
+<servlet-name>ValidateServlet</servlet-name>
+<servlet-class>ValidateServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>ValidateServlet</servlet-name>
+<url-pattern>/validate</url-pattern>
+</servlet-mapping>
+
+</web-app>
+Compile the Servlet
+
+Windows:
+
+javac -classpath "C:\Tomcat\lib\servlet-api.jar" ValidateServlet.java
+
+Linux:
+
+javac -classpath /opt/tomcat/lib/servlet-api.jar ValidateServlet.java
+Run the Application
+
+Open browser:
+
+http://localhost:8080/form-validation-servlet/index.html
+Sample Output
+
+If input is wrong:
+
+Name cannot be empty
+Invalid Email
+Invalid Age
+
+If correct:
+
+Registration Successful
+Name: Student
+Email: student@gmail.com
+Age: 20
+Result
+
+Thus the program for Form Validation using Servlet was successfully executed.

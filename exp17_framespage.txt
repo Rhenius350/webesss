@@ -1,0 +1,122 @@
+Project Folder
+frames-project
+Files Required
+index.html
+header.html
+menu.html
+home.html
+departments.html
+contact.html
+Project Structure
+frames-project/
+   index.html
+   header.html
+   menu.html
+   home.html
+   departments.html
+   contact.html
+Program
+File 1: index.html (Main Frames Page)
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Website using Frames</title>
+</head>
+
+<frameset rows="20%,80%">
+
+<frame src="header.html" name="headerFrame">
+
+<frameset cols="25%,75%">
+<frame src="menu.html" name="menuFrame">
+<frame src="home.html" name="contentFrame">
+</frameset>
+
+</frameset>
+
+</html>
+File 2: header.html
+<!DOCTYPE html>
+<html>
+<body style="background-color:navy; color:white; text-align:center;">
+
+<h1>ABC Engineering College</h1>
+<p>Welcome to Our Official Website</p>
+
+</body>
+</html>
+File 3: menu.html
+<!DOCTYPE html>
+<html>
+<body style="background-color:lightgray;">
+
+<h3>Menu</h3>
+
+<a href="home.html" target="contentFrame">Home</a>
+<br><br>
+
+<a href="departments.html" target="contentFrame">Departments</a>
+<br><br>
+
+<a href="contact.html" target="contentFrame">Contact</a>
+
+</body>
+</html>
+File 4: home.html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Welcome to ABC College</h2>
+
+<p>
+ABC Engineering College is one of the top institutions
+providing quality education in engineering and technology.
+</p>
+
+</body>
+</html>
+File 5: departments.html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Departments</h2>
+
+<ul>
+<li>Computer Science Engineering</li>
+<li>Information Technology</li>
+<li>Electronics and Communication</li>
+<li>Mechanical Engineering</li>
+<li>Civil Engineering</li>
+</ul>
+
+</body>
+</html>
+File 6: contact.html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Contact Us</h2>
+
+<p>Email: abccollege@gmail.com</p>
+<p>Phone: 9876543210</p>
+<p>Location: Tamil Nadu, India</p>
+
+</body>
+</html>
+How to Run
+Open the folder:
+frames-project
+Open:
+index.html
+Output
+
+The webpage will display:
+
+Top → College header
+Left → Navigation menu
+Right → Page content
+
+Clicking menu links will load pages in the right frame.

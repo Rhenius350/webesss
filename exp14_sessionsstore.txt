@@ -1,0 +1,34 @@
+14. Store User Data in Sessions (PHP)
+Aim
+To store and retrieve user data using sessions.
+
+Files
+session-app/
+login.php
+home.php
+logout.php
+login.php
+<?php
+session_start();
+?>
+
+<form method="post" action="home.php">
+Enter Username:
+<input type="text" name="username">
+<input type="submit" value="Login">
+</form>
+home.php
+<?php
+session_start();
+
+$_SESSION['user'] = $_POST['username'];
+
+echo "Welcome " . $_SESSION['user'];
+echo "<br><a href='logout.php'>Logout</a>";
+?>
+logout.php
+<?php
+session_start();
+session_destroy();
+echo "Session destroyed";
+?>

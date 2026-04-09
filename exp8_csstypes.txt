@@ -1,0 +1,129 @@
+Experiment 8: Create a Web Page with All Types of CSS
+Aim
+
+To create a web page demonstrating Inline CSS, Internal CSS, and External CSS.
+
+Theory
+
+CSS (Cascading Style Sheets) is used to design and style web pages.
+There are three main types of CSS used in web development:
+
+Inline CSS – Applied directly inside HTML tags using the style attribute.
+Internal CSS – Written inside the <style> tag within the <head> section.
+External CSS – Written in a separate .css file and linked to the HTML file.
+
+Using these methods helps improve webpage appearance and maintainability.
+
+Algorithm
+Start the program.
+Create an HTML file.
+Add Inline CSS to an HTML element.
+Add Internal CSS inside the <style> tag.
+Create an External CSS file.
+Link the external CSS file to the HTML file.
+Apply styles to headings, paragraphs, and sections.
+Save and run the program in a browser.
+Stop.
+Procedure
+
+Step 1: Create a folder named
+
+css-types
+
+Step 2: Create two files inside the folder
+
+index.html
+style.css
+
+Step 3: Write the HTML code.
+
+Step 4: Write the external CSS code.
+
+Step 5: Open the HTML file in a browser.
+
+Program
+File 1: index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Types of CSS</title>
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Internal CSS -->
+<style>
+
+body{
+font-family: Arial;
+background-color: #f2f2f2;
+}
+
+h2{
+color: blue;
+text-align: center;
+}
+
+.box{
+background-color: white;
+padding: 20px;
+margin: 20px;
+border: 2px solid black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 style="color:red; text-align:center;">
+Inline CSS Example
+</h1>
+
+<div class="box">
+<h2>Internal CSS Example</h2>
+<p>
+This paragraph is styled using internal CSS.
+</p>
+</div>
+
+<div class="external">
+<h2>External CSS Example</h2>
+<p>
+This section is styled using external CSS file.
+</p>
+</div>
+
+</body>
+</html>
+File 2: style.css
+.external{
+background-color: lightgreen;
+padding: 20px;
+margin: 20px;
+border-radius: 10px;
+}
+
+.external h2{
+color: darkgreen;
+}
+
+.external p{
+font-size: 18px;
+}
+File Structure
+css-types
+   index.html
+   style.css
+How to Run
+Save both files in the same folder.
+Double-click index.html.
+The browser will display the styled webpage.
+Output (Expected)
+
+The web page will show:
+
+A red heading using Inline CSS
+A blue heading section using Internal CSS
+A green styled box using External CSS

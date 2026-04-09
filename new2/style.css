@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px blue;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #ff5722;
+    color: green;
+    border: none;
+}
+
+button:hover {
+    background: #4a148c;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}

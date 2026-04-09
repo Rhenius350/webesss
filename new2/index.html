@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theatre Seat Booking - AJAX</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<div class="container">
+    <h2>Theatre Seat Booking</h2>
+
+    <form id="orderForm">
+        <input type="text" name="customer" placeholder="Enter Customer Name" required>
+
+        <select name="movie">
+            <option value="Leo">Leo</option>
+            <option value="Jailer">Jailer</option>
+            <option value="Vikram">Vikram</option>
+        </select>
+
+        <select name="seat_type">
+            <option value="Silver">Silver - ₹150</option>
+            <option value="Gold">Gold - ₹250</option>
+            <option value="Platinum">Platinum - ₹350</option>
+        </select>
+
+        <input type="number" name="tickets" min="1" placeholder="Number of Tickets" required>
+
+        <button type="submit">Book Ticket</button>
+    </form>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

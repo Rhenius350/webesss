@@ -1,0 +1,103 @@
+Algorithm
+Start the program.
+Create an HTML form to collect user details.
+Submit the form to a PHP page.
+PHP stores the user details in cookies.
+Redirect to another page.
+Retrieve cookie values.
+Display stored user information.
+Stop.
+Project Folder
+cookie-app
+Files Required
+index.html
+setcookie.php
+dashboard.php
+logout.php
+Project Structure
+cookie-app/
+   index.html
+   setcookie.php
+   dashboard.php
+   logout.php
+Program
+File 1: index.html (Login Page)
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cookie Login</title>
+</head>
+
+<body>
+
+<h2>Login Page</h2>
+
+<form action="setcookie.php" method="post">
+
+Enter Name:
+<input type="text" name="username" required>
+<br><br>
+
+Enter Department:
+<input type="text" name="dept" required>
+<br><br>
+
+<input type="submit" value="Login">
+
+</form>
+
+</body>
+</html>
+File 2: setcookie.php (Store Cookie)
+<?php
+
+$name = $_POST['username'];
+$dept = $_POST['dept'];
+
+setcookie("username", $name, time()+3600);
+setcookie("department", $dept, time()+3600);
+
+header("Location: dashboard.php");
+
+?>
+File 3: dashboard.php (Retrieve Cookie)
+<?php
+
+if(isset($_COOKIE['username'])){
+
+$name = $_COOKIE['username'];
+$dept = $_COOKIE['department'];
+
+echo "<h2>Welcome ".$name."</h2>";
+echo "Department: ".$dept;
+
+echo "<br><br>";
+echo "<a href='logout.php'>Logout</a>";
+
+}
+else{
+echo "No Cookie Found. Please Login.";
+}
+
+?>
+File 4: logout.php (Delete Cookie)
+<?php
+
+setcookie("username","",time()-3600);
+setcookie("department","",time()-3600);
+
+echo "Logged Out Successfully";
+echo "<br><br>";
+echo "<a href='index.html'>Login Again</a>";
+
+?>
+How to Run
+
+Start:
+
+Apache
+MySQL (optional but usually started with XAMPP)
+
+Open browser:
+
+http://localhost/cookie-app/index.html

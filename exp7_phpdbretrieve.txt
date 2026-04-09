@@ -1,0 +1,84 @@
+7. Create a PHP File to Retrieve Data from Database
+Aim
+
+To retrieve and display student data from a database using PHP.
+
+Requirements
+XAMPP
+MySQL
+PHP
+Database
+CREATE DATABASE college;
+
+USE college;
+
+CREATE TABLE students(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(50),
+dept VARCHAR(50),
+age INT
+);
+
+INSERT INTO students(name,dept,age)
+VALUES
+('Arun','CSE',20),
+('Kumar','ECE',21),
+('Ravi','IT',19);
+Folder Structure
+php-db/
+connect.php
+display.php
+connect.php
+<?php
+$host = "localhost";
+$user = "root";
+$password = "";
+$dbname = "college";
+
+$conn = mysqli_connect($host,$user,$password,$dbname);
+
+if(!$conn){
+die("Connection failed: " . mysqli_connect_error());
+}
+?>
+display.php
+<?php
+include "connect.php";
+
+$sql = "SELECT * FROM students";
+$result = mysqli_query($conn,$sql);
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Data</title>
+</head>
+
+<body>
+
+<h2>Student Details</h2>
+
+<table border="1">
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Age</th>
+</tr>
+
+<?php
+while($row = mysqli_fetch_assoc($result)){
+echo "<tr>";
+echo "<td>".$row['id']."</td>";
+echo "<td>".$row['name']."</td>";
+echo "<td>".$row['dept']."</td>";
+echo "<td>".$row['age']."</td>";
+echo "</tr>";
+}
+?>
+
+</table>
+
+</body>
+</html>

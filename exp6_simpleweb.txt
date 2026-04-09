@@ -1,0 +1,53 @@
+6. Simple Web Page
+Aim
+
+To design a simple web page using HTML with headings, images, links, lists, and formatting.
+
+Requirements
+HTML
+Browser
+Procedure
+Create an HTML file.
+Add title and heading.
+Insert text, lists, images, and links.
+Save and open in browser.
+File Structure
+simple-webpage/
+index.html
+college.jpg
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Web Page</title>
+</head>
+
+<body>
+
+<h1>Welcome to My Website</h1>
+
+<p>This is a simple web page created using HTML.</p>
+
+<h2>Departments</h2>
+<ul>
+<li>CSE</li>
+<li>IT</li>
+<li>ECE</li>
+<li>Mechanical</li>
+</ul>
+
+<h2>College Image</h2>
+<img src="college.jpg" width="400">
+
+<h2>Useful Links</h2>
+<a href="https://www.google.com">Visit Google</a>
+
+<h2>Ordered List</h2>
+<ol>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ol>
+
+</body>
+</html>

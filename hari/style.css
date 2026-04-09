@@ -1,0 +1,31 @@
+body{
+font-family: Arial;
+background:#f0f2f5;
+}
+.container{
+width:500px;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:80px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+button{
+background:#28a745;
+color:white;
+padding:10px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+table, th, td{
+border:1px solid gray;
+padding:8px;
+text-align:center;
+}

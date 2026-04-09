@@ -1,0 +1,54 @@
+11. Enter DOB in Servlet and Calculate Age
+Aim
+To calculate age from date of birth using Servlet.
+
+Files
+age-servlet/
+index.html
+AgeServlet.java
+web.xml
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Age Calculator</title>
+</head>
+
+<body>
+
+<h2>Age Calculator</h2>
+
+<form action="age">
+Enter Date of Birth:
+<input type="date" name="dob">
+<br><br>
+<input type="submit" value="Calculate Age">
+</form>
+
+</body>
+</html>
+AgeServlet.java
+import java.io.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+import java.time.*;
+
+public class AgeServlet extends HttpServlet {
+
+public void doGet(HttpServletRequest request,
+HttpServletResponse response)
+throws ServletException, IOException {
+
+response.setContentType("text/html");
+PrintWriter out = response.getWriter();
+
+String dob = request.getParameter("dob");
+
+LocalDate birthDate = LocalDate.parse(dob);
+LocalDate currentDate = LocalDate.now();
+
+int age = Period.between(birthDate,currentDate).getYears();
+
+out.println("Your Age is: " + age);
+}
+}

@@ -1,0 +1,118 @@
+Aim
+
+To display multiple web pages inside a single web page using HTML iframe.
+
+Theory
+
+An iframe (Inline Frame) is an HTML element used to embed another webpage inside the current webpage.
+It allows displaying external or internal pages without leaving the main page.
+
+Syntax:
+
+<iframe src="page.html"></iframe>
+
+Common attributes:
+
+src → page to display
+width → frame width
+height → frame height
+title → description for accessibility
+Algorithm
+Start the program.
+Create a folder for the iframe project.
+Create HTML files.
+Use iframe tag in the main page.
+Load other pages inside iframe.
+Save and run the program.
+Stop.
+Procedure
+Step 1: Create Project Folder
+iframe-project
+Step 2: Create Files
+index.html
+about.html
+contact.html
+Project Structure
+iframe-project/
+   index.html
+   about.html
+   contact.html
+Program
+File 1: index.html
+
+(Main page containing iframe)
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>IFrame Example</title>
+</head>
+
+<body>
+
+<h2>College Website</h2>
+
+<h3>About Page</h3>
+<iframe src="about.html" width="500" height="300"></iframe>
+
+<br><br>
+
+<h3>Contact Page</h3>
+<iframe src="contact.html" width="500" height="300"></iframe>
+
+</body>
+</html>
+File 2: about.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>About College</title>
+</head>
+
+<body>
+
+<h2>About Our College</h2>
+
+<p>
+Our college provides quality education in
+Engineering and Technology.
+</p>
+
+<ul>
+<li>Computer Science</li>
+<li>Information Technology</li>
+<li>Electronics</li>
+</ul>
+
+</body>
+</html>
+File 3: contact.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Page</title>
+</head>
+
+<body>
+
+<h2>Contact Details</h2>
+
+<p>Email: college@gmail.com</p>
+<p>Phone: 9876543210</p>
+<p>Location: Tamil Nadu</p>
+
+</body>
+</html>
+How to Run
+Open the folder:
+iframe-project
+Open:
+index.html
+The browser will display two webpages inside the main page.
+Expected Output
+
+The webpage will show:
+
+Main heading: College Website
+About page displayed inside iframe
+Contact page displayed inside iframe

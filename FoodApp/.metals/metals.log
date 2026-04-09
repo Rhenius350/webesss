@@ -1,0 +1,160 @@
+2026.03.17 15:38:02 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.03.17 15:38:02 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+Mar 17, 2026 3:38:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.03.17 15:38:05 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:06 WARN  no build tool detected in workspace 'C:\xampp\tomcat\webapps\FoodApp'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+Mar 17, 2026 3:38:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.03.17 15:38:05 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:06 WARN  Build server is not auto-connectable.
+2026.03.17 15:38:06 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+Mar 17, 2026 3:38:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.03.17 15:38:07 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+Mar 17, 2026 3:38:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+2026.03.17 15:38:07 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+Mar 17, 2026 3:38:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.03.17 15:38:07 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:07 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:07 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:08 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:10 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:38:14 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:35 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:35 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+Mar 17, 2026 3:54:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 21
+2026.03.17 15:54:35 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:35 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:35 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:35 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+Mar 17, 2026 3:54:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+Mar 17, 2026 3:54:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+2026.03.17 15:54:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:54:37 INFO  Created report: Optional[file:///C:/xampp/tomcat/webapps/FoodApp/WEB-INF/classes/OrderServlet.java]
+2026.03.17 15:54:37 INFO  empty definition using pc, found symbol in pc: _empty_/HttpServletRequest# (full report at: "C:\xampp\tomcat\webapps\FoodApp\.metals\.reports\metals-full\2026-03-17\r_empty-definition_15-54-37-233.md")
+2026.03.17 15:54:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:25 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:27 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:27 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:27 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:27 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:27 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:28 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 15:55:28 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:29 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 15:55:29 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:29 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:55:30 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:00 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:00 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:00 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:05 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:06 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:07 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:09 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:09 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:09 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:10 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:13 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:13 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:16 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:16 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:16 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:16 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:17 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:17 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:18 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:17 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:18 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 15:59:18 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:19 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:20 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 15:59:20 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:21 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:41 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 15:59:41 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:36 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 16:07:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:37 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:38 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:41 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:41 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:43 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:43 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:43 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:44 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:44 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:44 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:44 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:45 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:45 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:45 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:45 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:45 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:46 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:47 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 16:07:47 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:07:47 INFO  time: code lens generation in 1.71s
+2026.03.17 16:08:13 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:13 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:15 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:18 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:18 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:20 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:20 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:20 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:20 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:21 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 16:08:21 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:21 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:21 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:21 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:23 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:23 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:23 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:23 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:24 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 16:08:24 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:08:25 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:13:08 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:13:26 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:13:28 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:23:34 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:24:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:24:12 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 16:24:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:24:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:24:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:24:12 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:24:15 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:36 WARN  no build target for: C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java
+2026.03.17 16:25:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:36 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:37 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:25:37 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:26:00 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:26:33 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:26:42 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:27:06 INFO  no build target found for C:\xampp\tomcat\webapps\FoodApp\WEB-INF\classes\OrderServlet.java. Using fallback presentation compiler.
+2026.03.17 16:28:12 INFO  Shutting down server
+2026.03.17 16:28:12 INFO  Memory monitor stopped
+2026.03.17 16:28:12 INFO  shutting down Metals
+2026.03.17 16:28:12 INFO  Exiting server

@@ -1,0 +1,57 @@
+4. Interactive Website
+Aim
+
+To create a dynamic and interactive website using HTML, CSS, and JavaScript.
+
+Files
+interactive/
+index.html
+style.css
+script.js
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Interactive Website</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<h1>Interactive Website</h1>
+
+<button onclick="changeColor()">Change Background</button>
+
+<br><br>
+
+<input type="text" id="name" placeholder="Enter name">
+<button onclick="welcome()">Submit</button>
+
+<p id="message"></p>
+
+</body>
+</html>
+style.css
+body{
+font-family:Arial;
+text-align:center;
+}
+
+button{
+padding:10px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+}
+script.js
+function changeColor(){
+document.body.style.backgroundColor="lightyellow";
+}
+
+function welcome(){
+var name=document.getElementById("name").value;
+document.getElementById("message").innerHTML =
+"Welcome " + name;
+}

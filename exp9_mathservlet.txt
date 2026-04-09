@@ -1,0 +1,147 @@
+Experiment: Mathematical Operations using Servlet
+Aim
+
+To perform basic mathematical operations (Addition, Subtraction, Multiplication, Division) using Java Servlet.
+
+Theory
+
+A Servlet is a Java program that runs on a web server and handles client requests and responses.
+Using servlets, we can process user input from an HTML form and perform calculations.
+
+The servlet receives:
+
+Input numbers from the user
+Performs operations
+Sends the result back to the browser.
+Algorithm
+Start the program.
+Create an HTML form to accept two numbers.
+Send the data to the servlet.
+Read the values in the servlet.
+Convert input values into integers.
+Perform mathematical operations:
+Addition
+Subtraction
+Multiplication
+Division
+Display the results in the browser.
+Stop the program.
+Procedure
+Step 1: Start Apache Tomcat Server
+
+Open browser and check:
+
+http://localhost:8080
+Step 2: Create Project Structure
+MathServletApp
+│
+│── index.html
+│
+└── WEB-INF
+     │── web.xml
+     │
+     └── classes
+           MathServlet.java
+Program
+File 1: index.html
+
+HTML form to get input from user.
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mathematical Operations</title>
+</head>
+
+<body>
+
+<h2>Mathematical Operations using Servlet</h2>
+
+<form action="math">
+
+Enter Number 1:
+<input type="number" name="num1" required>
+<br><br>
+
+Enter Number 2:
+<input type="number" name="num2" required>
+<br><br>
+
+<input type="submit" value="Calculate">
+
+</form>
+
+</body>
+</html>
+File 2: MathServlet.java
+import java.io.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+
+public class MathServlet extends HttpServlet {
+
+public void doGet(HttpServletRequest request,
+HttpServletResponse response)
+throws ServletException, IOException {
+
+response.setContentType("text/html");
+PrintWriter out = response.getWriter();
+
+out.println("<html><body>");
+out.println("<h2>Mathematical Operations Result</h2>");
+
+int num1 = Integer.parseInt(request.getParameter("num1"));
+int num2 = Integer.parseInt(request.getParameter("num2"));
+
+int add = num1 + num2;
+int sub = num1 - num2;
+int mul = num1 * num2;
+double div = (double) num1 / num2;
+
+out.println("Addition: " + add + "<br>");
+out.println("Subtraction: " + sub + "<br>");
+out.println("Multiplication: " + mul + "<br>");
+out.println("Division: " + div + "<br>");
+
+out.println("</body></html>");
+
+}
+}
+File 3: web.xml
+<web-app>
+
+<servlet>
+<servlet-name>MathServlet</servlet-name>
+<servlet-class>MathServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>MathServlet</servlet-name>
+<url-pattern>/math</url-pattern>
+</servlet-mapping>
+
+</web-app>
+Compile the Servlet
+
+Windows:
+
+javac -classpath "C:\Tomcat\lib\servlet-api.jar" MathServlet.java
+
+Linux:
+
+javac -classpath /opt/tomcat/lib/servlet-api.jar MathServlet.java
+Run the Application
+
+Open in browser:
+
+http://localhost:8080/MathServletApp/index.html
+
+Enter numbers and click Calculate.
+
+Sample Output
+Mathematical Operations Result
+
+Addition: 15
+Subtraction: 5
+Multiplication: 50
+Division: 2.0

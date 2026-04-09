@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AJAX PHP Form</title>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    Confirm Password: <input type="password" id="confirm"><br><br>
+    Phone: <input type="text" id="phone"><br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male">Male
+    <input type="radio" name="gender" value="Female">Female<br><br>
+
+    <button type="button" onclick="validateAndSend()">Submit</button>
+</form>
+
+<p id="message"></p>
+
+</body>
+</html>

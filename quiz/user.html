@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Register - Take Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" style="max-width: 500px;">
+        <div class="card">
+            <h2>Start Your Quiz</h2>
+            <p>Please enter your full name below to start the Web Technology Quiz.</p>
+            <form action="take_quiz.php" method="POST">
+                <div class="form-group">
+                    <label for="username">Your Full Name:</label>
+                    <input type="text" id="username" name="username" required placeholder="e.g. John Doe">
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Start Quiz</button>
+            </form>
+            <div style="margin-top: 15px; text-align: center;">
+                <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">&larr; Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,266 @@
+2026.03.10 15:25:15 INFO  Started: Metals version 1.6.6 in folders 'C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp' for client Visual Studio Code 1.110.1.
+2026.03.10 15:25:15 INFO  Memory monitor started
+2026.03.10 15:25:19 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.03.10 15:25:20 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 10, 2026 3:25:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.03.10 15:25:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:22 WARN  no build tool detected in workspace 'C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.03.10 15:25:22 WARN  Build server is not auto-connectable.
+2026.03.10 15:25:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 10, 2026 3:25:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+Mar 10, 2026 3:25:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+2026.03.10 15:25:22 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+Mar 10, 2026 3:25:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+Mar 10, 2026 3:25:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.03.10 15:25:22 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:22 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:24 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:27 INFO  time: code lens generation in 5.01s
+2026.03.10 15:25:27 INFO  time: code lens generation in 4.15s
+2026.03.10 15:25:28 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:28 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:34 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:25:34 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java
+2026.03.10 15:25:34 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:35 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:25:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+2026.03.10 15:25:34 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:34 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:36 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:38 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:39 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:40 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:25:43 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Mar 10, 2026 3:25:43 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Mar 10, 2026 3:25:43 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.03.10 15:25:43 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:53 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:25:59 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:25:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 65
+2026.03.10 15:26:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:00 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java
+2026.03.10 15:26:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:01 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:26:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 66
+2026.03.10 15:26:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:01 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:02 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:02 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:17 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:17 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java
+2026.03.10 15:26:17 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:26:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 80
+2026.03.10 15:26:17 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:17 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:43 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:26:44 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.10 15:26:43 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:26:44 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 10, 2026 3:26:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 93
+2026.03.10 15:26:44 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:26:45 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:27:32 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 10, 2026 3:27:33 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.03.10 15:27:35 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:27:54 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:27:54 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:27:54 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:27:56 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:29:07 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:29:07 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:29:33 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 10, 2026 3:29:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 115
+2026.03.10 15:31:10 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:31:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:31:12 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java
+2026.03.10 15:31:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:31:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 118
+2026.03.10 15:31:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:31:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 125
+2026.03.10 15:31:13 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:15 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:16 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:18 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java
+2026.03.10 15:31:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:31:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 135
+2026.03.10 15:31:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:18 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:21 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java
+2026.03.10 15:31:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:21 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:24 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:24 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java
+2026.03.10 15:31:24 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:31:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 155
+2026.03.10 15:31:24 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:24 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:25 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:24 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:30 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LoginServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:30 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java
+2026.03.10 15:31:30 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:31 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:30 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:31 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:30 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:32 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:33 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:31:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 177
+2026.03.10 15:31:33 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:31:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 180
+2026.03.10 15:31:35 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:36 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:37 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:38 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:53 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\AddToCartServlet.java. Using fallback presentation compiler.
+2026.03.10 15:31:55 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.10 15:31:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:31:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:31:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:31:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:31:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:04 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:04 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:10 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:10 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:10 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:10 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:11 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.10 15:32:11 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:32:12 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java
+2026.03.10 15:32:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:32:13 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:32:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 229
+2026.03.10 15:32:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:32:13 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:32:12 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:32:14 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:32:14 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:00 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java
+2026.03.10 15:33:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:01 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:03 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:03 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:04 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:04 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:04 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:05 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:05 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:33:22 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Mar 10, 2026 3:33:23 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Mar 10, 2026 3:33:25 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Mar 10, 2026 3:33:26 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.03.10 15:33:54 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\RemoveItemServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:55 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java
+2026.03.10 15:33:54 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.10 15:33:55 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\LogoutServlet.java. Using fallback presentation compiler.
+Mar 10, 2026 3:33:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 272
+2026.03.10 15:33:57 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:33:57 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.10 15:33:57 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:33:57 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:33:57 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:33:58 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:00 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:02 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:02 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:02 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:02 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 10, 2026 3:34:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 292
+2026.03.10 15:34:03 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.10 15:34:03 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:03 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:03 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:05 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:05 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:06 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:34:06 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.10 15:34:06 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.10 15:38:03 INFO  Shutting down server
+2026.03.10 15:38:03 INFO  Memory monitor stopped
+2026.03.10 15:38:03 INFO  shutting down Metals
+2026.03.10 15:38:03 INFO  Exiting server
+2026.03.11 23:12:24 INFO  Started: Metals version 1.6.6 in folders 'C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp' for client Visual Studio Code 1.110.1.
+2026.03.11 23:12:24 INFO  Memory monitor started
+2026.03.11 23:12:25 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.03.11 23:12:25 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:26 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:26 WARN  no build tool detected in workspace 'C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.03.11 23:12:27 WARN  Build server is not auto-connectable.
+2026.03.11 23:12:27 WARN  no build target for: C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java
+2026.03.11 23:12:27 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:29 INFO  time: code lens generation in 2.73s
+2026.03.11 23:12:33 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:45 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:45 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:45 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:45 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+Mar 11, 2026 11:12:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+Mar 11, 2026 11:12:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+Mar 11, 2026 11:12:46 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+2026.03.11 23:12:46 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:48 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:51 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:12:53 INFO  no build target found for C:\Tomcat\webapps\OnlineFoodApp\WEB-INF\classes\com\foodapp\DBConnection.java. Using fallback presentation compiler.
+2026.03.11 23:18:28 INFO  Shutting down server
+2026.03.11 23:18:28 INFO  Memory monitor stopped
+2026.03.11 23:18:28 INFO  shutting down Metals
+2026.03.11 23:18:28 INFO  Exiting server

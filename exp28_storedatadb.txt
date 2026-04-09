@@ -1,0 +1,173 @@
+Algorithm
+Start the program.
+Create a database in MySQL.
+Create a table for storing student details.
+Design a registration form.
+Submit the form to PHP script.
+Connect PHP to the database.
+Insert the form data into the table.
+Display success message.
+Stop.
+Step 1: Create Database
+
+Open MySQL / phpMyAdmin and run:
+
+CREATE DATABASE college_db;
+Step 2: Use Database
+USE college_db;
+Step 3: Create Table
+CREATE TABLE students (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(50),
+regno VARCHAR(20),
+department VARCHAR(50),
+email VARCHAR(50)
+);
+Project Folder
+
+Inside htdocs
+
+student-form-db
+Files Required
+index.html
+connect.php
+insert.php
+view.php
+Project Structure
+student-form-db/
+   index.html
+   connect.php
+   insert.php
+   view.php
+Program
+File 1: index.html (Student Registration Form)
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+</head>
+
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="insert.php" method="post">
+
+Name:
+<input type="text" name="name" required>
+<br><br>
+
+Register Number:
+<input type="text" name="regno" required>
+<br><br>
+
+Department:
+<input type="text" name="department" required>
+<br><br>
+
+Email:
+<input type="email" name="email" required>
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
+File 2: connect.php (Database Connection)
+<?php
+
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "college_db";
+
+$conn = mysqli_connect($host, $user, $password, $database);
+
+if(!$conn){
+die("Database Connection Failed");
+}
+
+?>
+File 3: insert.php (Insert Data into Database)
+<?php
+include "connect.php";
+
+$name = $_POST['name'];
+$regno = $_POST['regno'];
+$department = $_POST['department'];
+$email = $_POST['email'];
+
+$sql = "INSERT INTO students(name, regno, department, email)
+VALUES('$name','$regno','$department','$email')";
+
+if(mysqli_query($conn, $sql)){
+echo "<h2>Student Registered Successfully</h2>";
+echo "<a href='view.php'>View Students</a>";
+}
+else{
+echo "Error inserting data";
+}
+
+?>
+File 4: view.php (Display Stored Students)
+<?php
+include "connect.php";
+
+$sql = "SELECT * FROM students";
+$result = mysqli_query($conn, $sql);
+
+echo "<h2>Student List</h2>";
+
+echo "<table border='1' cellpadding='10'>";
+echo "<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Register No</th>
+<th>Department</th>
+<th>Email</th>
+</tr>";
+
+while($row = mysqli_fetch_assoc($result)){
+echo "<tr>";
+echo "<td>".$row['id']."</td>";
+echo "<td>".$row['name']."</td>";
+echo "<td>".$row['regno']."</td>";
+echo "<td>".$row['department']."</td>";
+echo "<td>".$row['email']."</td>";
+echo "</tr>";
+}
+
+echo "</table>";
+?>
+How to Run
+
+Start:
+
+Apache
+MySQL
+
+Open browser:
+
+http://localhost/student-form-db/index.html
+Working Flow
+Form → insert.php → Database → view.php
+
+User enters data → PHP stores in database → Data displayed.
+
+Sample Output
+
+After registration:
+
+Student Registered Successfully
+View Students
+
+Student List:
+
+ID   Name   RegNo   Department   Email
+1    Arun   21IT01  IT           arun@gmail.com
+2    Divya  21CSE02 CSE          divya@gmail.com
+Result
+
+Thus the program to store student data into the database using PHP was successfully implemented and executed.

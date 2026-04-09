@@ -1,0 +1,266 @@
+Experiment 29: GCT College Website (4 Web Pages)
+Aim
+
+To design a GCT College Website using HTML and CSS with multiple web pages and navigation.
+
+Pages Included
+Home
+About
+Departments
+Contact
+Folder Structure
+gct-college-website/
+   index.html
+   about.html
+   departments.html
+   contact.html
+   style.css
+Step 1: Create Project Folder
+
+Create a folder:
+
+gct-college-website
+
+Inside it create 5 files:
+
+index.html
+about.html
+departments.html
+contact.html
+style.css
+File 1: index.html (Home Page)
+<!DOCTYPE html>
+<html>
+<head>
+<title>GCT College - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Government College of Technology</h1>
+<p>Coimbatore, Tamil Nadu</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="departments.html">Departments</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome to GCT</h2>
+<p>
+Government College of Technology (GCT) is one of the premier
+engineering institutions known for academic excellence and
+quality education.
+</p>
+
+<p>
+The college provides undergraduate and postgraduate programs
+in various engineering disciplines.
+</p>
+</section>
+
+<footer>
+<p>© 2026 GCT College</p>
+</footer>
+
+</body>
+</html>
+File 2: about.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>About GCT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>About GCT College</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="departments.html">Departments</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h2>History</h2>
+<p>
+GCT was established to provide quality technical education
+and develop skilled engineers for the nation.
+</p>
+
+<h2>Vision</h2>
+<p>
+To become a center of excellence in engineering education
+and research.
+</p>
+
+<h2>Mission</h2>
+<ul>
+<li>Provide quality education</li>
+<li>Encourage innovation</li>
+<li>Develop professional engineers</li>
+</ul>
+</section>
+
+<footer>
+<p>GCT College</p>
+</footer>
+
+</body>
+</html>
+File 3: departments.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Departments</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Departments</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="departments.html">Departments</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+<h2>Engineering Departments</h2>
+
+<ul>
+<li>Computer Science Engineering</li>
+<li>Information Technology</li>
+<li>Electronics and Communication Engineering</li>
+<li>Mechanical Engineering</li>
+<li>Civil Engineering</li>
+<li>Electrical and Electronics Engineering</li>
+</ul>
+
+</section>
+
+<footer>
+<p>GCT College</p>
+</footer>
+
+</body>
+</html>
+File 4: contact.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Contact GCT</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="departments.html">Departments</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+<h2>Contact Details</h2>
+
+<p>Address: Government College of Technology, Coimbatore</p>
+<p>Phone: 0422-123456</p>
+<p>Email: info@gct.ac.in</p>
+
+<h3>Send Message</h3>
+
+<form>
+Name:
+<input type="text"><br><br>
+
+Email:
+<input type="email"><br><br>
+
+Message:<br>
+<textarea rows="4" cols="30"></textarea><br><br>
+
+<input type="submit" value="Send">
+</form>
+
+</section>
+
+<footer>
+<p>© GCT College</p>
+</footer>
+
+</body>
+</html>
+File 5: style.css
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#002b5c;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#444;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+padding:20px;
+background:white;
+margin:20px;
+}
+
+footer{
+background:#002b5c;
+color:white;
+text-align:center;
+padding:10px;
+}
+How to Run
+
+Open the folder:
+
+gct-college-website
+
+Open:
+
+index.html

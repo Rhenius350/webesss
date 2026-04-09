@@ -1,0 +1,127 @@
+Algorithm
+Start the program.
+Open MySQL server.
+Create database.
+Create a table.
+Insert sample records.
+Create a PHP file.
+Connect PHP with MySQL database.
+Retrieve records from table.
+Display records in browser.
+Stop.
+Requirements
+XAMPP / WAMP / LAMP
+PHP
+MySQL
+Web browser
+Step 1: Create Database
+
+Open phpMyAdmin or MySQL terminal and run:
+
+CREATE DATABASE college;
+Step 2: Use Database
+USE college;
+Step 3: Create Table
+CREATE TABLE students (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(50),
+department VARCHAR(50),
+email VARCHAR(50)
+);
+Step 4: Insert Sample Data
+INSERT INTO students(name, department, email)
+VALUES
+('Arun','CSE','arun@gmail.com'),
+('Kumar','IT','kumar@gmail.com'),
+('Divya','ECE','divya@gmail.com');
+Project Folder
+
+Create inside htdocs:
+
+db-php
+Files
+connect.php
+display.php
+Project Structure
+db-php/
+   connect.php
+   display.php
+Program
+File 1: connect.php
+
+(Database connection file)
+
+<?php
+
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "college";
+
+$conn = mysqli_connect($host, $user, $password, $database);
+
+if(!$conn){
+die("Database Connection Failed");
+}
+
+?>
+File 2: display.php
+
+(Display user details)
+
+<?php
+include "connect.php";
+
+$sql = "SELECT * FROM students";
+$result = mysqli_query($conn, $sql);
+
+echo "<h2>Student Details</h2>";
+
+echo "<table border='1' cellpadding='10'>";
+echo "<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Email</th>
+</tr>";
+
+while($row = mysqli_fetch_assoc($result)){
+echo "<tr>";
+echo "<td>".$row['id']."</td>";
+echo "<td>".$row['name']."</td>";
+echo "<td>".$row['department']."</td>";
+echo "<td>".$row['email']."</td>";
+echo "</tr>";
+}
+
+echo "</table>";
+?>
+How to Run
+
+Start XAMPP:
+
+Apache
+MySQL
+
+Open browser:
+
+http://localhost/db-php/display.php
+Expected Output
+
+The webpage will display a table of student details from the database.
+
+Example:
+
+ID   Name    Department   Email
+1    Arun    CSE          arun@gmail.com
+2    Kumar   IT           kumar@gmail.com
+3    Divya   ECE          divya@gmail.com
+Result
+
+Thus the program for Database Connectivity using PHP was successfully implemented and executed.
+
+If you want, I can also give the best exam version which includes:
+
+Insert form
+Update data
+Delete records

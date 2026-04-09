@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <id>201</id>
+        <name>Arun</name>
+        <mark>85</mark>
+    </student>
+
+    <student>
+        <id>202</id>
+        <name>Priya</name>
+        <mark>90</mark>
+    </student>
+
+    <student>
+        <id>203</id>
+        <name>Karthik</name>
+        <mark>78</mark>
+    </student>
+</students>

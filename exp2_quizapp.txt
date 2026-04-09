@@ -1,0 +1,100 @@
+2. Quiz Application using PHP
+Aim
+
+To develop an online quiz application using PHP sessions.
+
+Requirements
+PHP
+XAMPP
+Browser
+Procedure
+Install XAMPP.
+Start Apache.
+Create quiz files.
+Use sessions to store user score.
+Folder Structure
+quiz-app/
+index.php
+quiz.php
+result.php
+
+
+index.php
+<?php
+session_start();
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Login</title>
+</head>
+
+<body>
+
+<h2>Quiz Application</h2>
+
+<form action="quiz.php" method="post">
+Enter Name:
+<input type="text" name="username" required>
+<br><br>
+<input type="submit" value="Start Quiz">
+</form>
+
+</body>
+</html>
+
+quiz.php
+
+<?php
+session_start();
+$_SESSION['username'] = $_POST['username'];
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+</head>
+
+<body>
+
+<h2>Welcome <?php echo $_SESSION['username']; ?></h2>
+
+<form action="result.php" method="post">
+
+<p>1. HTML stands for?</p>
+<input type="radio" name="q1" value="correct">Hyper Text Markup Language<br>
+<input type="radio" name="q1" value="wrong">High Text Machine Language<br>
+
+<p>2. CSS used for?</p>
+<input type="radio" name="q2" value="correct">Styling<br>
+<input type="radio" name="q2" value="wrong">Programming<br>
+
+<p>3. PHP is?</p>
+<input type="radio" name="q3" value="correct">Server Side Language<br>
+<input type="radio" name="q3" value="wrong">Database<br>
+
+<br>
+<input type="submit" value="Submit Quiz">
+
+</form>
+
+</body>
+</html>
+
+result.php
+
+<?php
+session_start();
+
+$score = 0;
+
+if($_POST['q1'] == "correct") $score++;
+if($_POST['q2'] == "correct") $score++;
+if($_POST['q3'] == "correct") $score++;
+
+echo "<h2>Quiz Result</h2>";
+echo "Student: ".$_SESSION['username']."<br>";
+echo "Score: ".$score." / 3";
+?>

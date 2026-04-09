@@ -1,0 +1,200 @@
+Aim
+
+To design a simple college website using HTML and CSS.
+
+Theory
+
+A college website provides information about:
+
+College details
+Departments
+Courses
+Contact information
+
+HTML is used to structure the webpage and CSS is used for styling.
+
+Algorithm
+Start the program.
+Create a project folder.
+Create HTML file and CSS file.
+Design header section.
+Create navigation menu.
+Add college image banner.
+Add departments and courses.
+Add contact details.
+Apply CSS styling.
+Run the webpage in browser.
+Stop.
+Project Folder
+college-website
+Files
+index.html
+style.css
+Project Structure
+college-website/
+   index.html
+   style.css
+Program
+File 1: index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>ABC Engineering College</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>ABC Engineering College</h1>
+<p>Empowering Students for the Future</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#departments">Departments</a>
+<a href="#courses">Courses</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="banner">
+<img src="college.jpg" alt="College Image">
+</section>
+
+<section id="about">
+<h2>About Our College</h2>
+<p>
+ABC Engineering College is one of the leading institutions
+providing quality education in engineering and technology.
+We focus on innovation, research and student development.
+</p>
+</section>
+
+<section id="departments">
+<h2>Departments</h2>
+<ul>
+<li>Computer Science Engineering</li>
+<li>Information Technology</li>
+<li>Electronics and Communication</li>
+<li>Mechanical Engineering</li>
+<li>Civil Engineering</li>
+</ul>
+</section>
+
+<section id="courses">
+<h2>Courses Offered</h2>
+
+<table border="1">
+<tr>
+<th>Course</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>B.E Computer Science</td>
+<td>4 Years</td>
+</tr>
+
+<tr>
+<td>B.Tech Information Technology</td>
+<td>4 Years</td>
+</tr>
+
+<tr>
+<td>B.E Mechanical</td>
+<td>4 Years</td>
+</tr>
+
+<tr>
+<td>B.E Civil</td>
+<td>4 Years</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<p>Email: abccollege@gmail.com</p>
+<p>Phone: 9876543210</p>
+<p>Location: Tamil Nadu, India</p>
+
+</section>
+
+<footer>
+<p>© 2026 ABC Engineering College</p>
+</footer>
+
+</body>
+</html>
+File 2: style.css
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#34495e;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.banner img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+section{
+padding:20px;
+margin:20px;
+background:white;
+border-radius:5px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table th, table td{
+padding:10px;
+text-align:center;
+}
+
+table th{
+background:#3498db;
+color:white;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+}
+How to Run
+Open folder:
+college-website

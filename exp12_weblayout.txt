@@ -1,0 +1,89 @@
+12. Web Page Creation (Complete Layout Website)
+Aim
+To create a structured website layout using HTML5.
+
+Files
+website-layout/
+index.html
+style.css
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Layout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>My College Website</h1>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Departments</a>
+<a href="#">Admissions</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>About College</h2>
+<p>Welcome to our college website.</p>
+</section>
+
+<aside>
+<h3>News</h3>
+<p>Admissions Open</p>
+</aside>
+
+<footer>
+<p>Copyright 2026</p>
+</footer>
+
+</body>
+</html>
+style.css
+body{
+font-family:Arial;
+margin:0;
+}
+
+header{
+background:#003366;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#444;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+section{
+padding:20px;
+width:70%;
+float:left;
+}
+
+aside{
+width:30%;
+float:right;
+background:#f2f2f2;
+padding:20px;
+}
+
+footer{
+clear:both;
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+}

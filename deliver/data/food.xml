@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<foods>
+    <food>
+        <id>101</id>
+        <name>Pizza</name>
+        <price>200</price>
+    </food>
+    <food>
+        <id>102</id>
+        <name>Burger</name>
+        <price>120</price>
+    </food>
+    <food>
+        <id>103</id>
+        <name>Sandwich</name>
+        <price>90</price>
+    </food>
+</foods>

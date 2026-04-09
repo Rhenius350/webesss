@@ -1,0 +1,223 @@
+Here is the complete lab-record style answer for
+
+Experiment 15: Static Website
+Aim
+
+To create a static college website using HTML and CSS.
+
+Theory
+
+A Static Website is a website where pages are fixed and displayed exactly as stored.
+It does not use databases or server-side processing. Static websites are built using:
+
+HTML (Structure)
+CSS (Design)
+Images (Optional)
+
+Static websites load faster and are easy to develop.
+
+Algorithm
+Start the program.
+Create a folder for the website.
+Create HTML pages: Home, About, Contact.
+Create a CSS file for styling.
+Link CSS file to all HTML pages.
+Add navigation links between pages.
+Open the website in browser.
+Stop.
+Procedure
+Step 1: Create a folder
+static-site
+Step 2: Create the following files
+index.html
+about.html
+contact.html
+style.css
+Project Structure
+static-site/
+   index.html
+   about.html
+   contact.html
+   style.css
+Program
+File 1: index.html
+
+(Home Page)
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>My College</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome</h2>
+<p>Welcome to our college website.</p>
+</section>
+
+<footer>
+<p>© 2026 My College</p>
+</footer>
+
+</body>
+</html>
+File 2: about.html
+
+(About Page)
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>About College</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>About Our College</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<p>
+Our college provides quality education in
+Engineering, Technology and Science.
+</p>
+
+<h3>Departments</h3>
+<ul>
+<li>Computer Science</li>
+<li>Information Technology</li>
+<li>Electronics</li>
+<li>Mechanical</li>
+</ul>
+</section>
+
+<footer>
+<p>© 2026 My College</p>
+</footer>
+
+</body>
+</html>
+File 3: contact.html
+
+(Contact Page)
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Contact Us</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<p>Email: mycollege@gmail.com</p>
+<p>Phone: 9876543210</p>
+<p>Address: Karur, Tamil Nadu</p>
+</section>
+
+<footer>
+<p>© 2026 My College</p>
+</footer>
+
+</body>
+</html>
+File 4: style.css
+body{
+font-family: Arial;
+background-color: #f2f2f2;
+margin:0;
+padding:0;
+}
+
+header{
+background-color: #2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background-color:#34495e;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+padding:20px;
+}
+
+footer{
+background-color:#2c3e50;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}
+How to Run
+Open the folder static-site.
+Double click:
+index.html
+Navigate between pages using menu.
+Expected Output
+
+The website will show:
+
+Home Page
+About Page
+Contact Page
+Navigation Menu
+Styled layout using CSS
+Result
+
+Thus the static college website using HTML and CSS was successfully created.
+
+If you want, I can also give the high-scoring version of this experiment that includes:
+
+Image banner
+College logo
+Departments table
+Admission form
+Better design (usually gets full marks).

@@ -1,0 +1,91 @@
+3. Fetch Student Details using Servlet
+Aim
+
+To fetch student records from MySQL database using Servlet.
+
+Database
+CREATE DATABASE college;
+
+USE college;
+
+CREATE TABLE students(
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(50),
+dept VARCHAR(50),
+age INT
+);
+
+INSERT INTO students(name,dept,age)
+VALUES
+('Arun','CSE',20),
+('Kumar','ECE',21),
+('Ravi','IT',19);
+Folder Structure
+ServletProject
+WEB-INF
+web.xml
+StudentServlet.java
+web.xml
+<web-app>
+
+<servlet>
+<servlet-name>StudentServlet</servlet-name>
+<servlet-class>StudentServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>StudentServlet</servlet-name>
+<url-pattern>/students</url-pattern>
+</servlet-mapping>
+
+</web-app>
+StudentServlet.java
+import java.io.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+import java.sql.*;
+
+public class StudentServlet extends HttpServlet {
+
+public void doGet(HttpServletRequest request,
+HttpServletResponse response)
+throws ServletException, IOException {
+
+response.setContentType("text/html");
+PrintWriter out = response.getWriter();
+
+out.println("<h2>Student Details</h2>");
+
+try {
+
+Class.forName("com.mysql.cj.jdbc.Driver");
+
+Connection con = DriverManager.getConnection(
+"jdbc:mysql://localhost:3306/college",
+"root",
+""
+);
+
+Statement st = con.createStatement();
+ResultSet rs = st.executeQuery("SELECT * FROM students");
+
+while(rs.next()){
+
+out.println(
+rs.getInt("id")+" "+
+rs.getString("name")+" "+
+rs.getString("dept")+" "+
+rs.getInt("age")+"<br>"
+);
+
+}
+
+con.close();
+
+}
+catch(Exception e){
+out.println(e);
+}
+
+}
+}

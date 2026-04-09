@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Web Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" style="max-width: 500px;">
+        <div class="card">
+            <h2>Admin Login</h2>
+            <p>Please enter your administrative credentials below.</p>
+            <!-- Submits via POST to the dashboard, dashboard acts as the validator -->
+            <form action="admin_dashboard.php" method="POST">
+                <div class="form-group">
+                    <label for="username">Admin Username:</label>
+                    <input type="text" id="username" name="admin_user" required placeholder="admin">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="admin_pass" required placeholder="admin">
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Login to Dashboard</button>
+            </form>
+            <div style="margin-top: 15px; text-align: center;">
+                <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">&larr; Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

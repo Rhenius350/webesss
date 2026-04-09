@@ -1,0 +1,39 @@
+2026.03.19 10:32:38 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.03.19 10:32:40 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:40 WARN  no build tool detected in workspace 'C:\xampp\tomcat\webapps\dbbus'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.03.19 10:32:40 WARN  Build server is not auto-connectable.
+2026.03.19 10:32:40 WARN  no build target for: C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java
+2026.03.19 10:32:40 WARN  no build target for: C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java
+2026.03.19 10:32:45 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:45 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:46 WARN  Running javac-semanticdb failed for file:///C:/xampp/tomcat/webapps/dbbus/WEB-INF/classes/LogoutServlet.java. Output:
+
+2026.03.19 10:32:46 INFO  time: code lens generation in 1.71s
+2026.03.19 10:32:47 INFO  time: code lens generation in 4.67s
+2026.03.19 10:32:47 INFO  time: code lens generation in 6.42s
+2026.03.19 10:32:48 WARN  no build target for: C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java
+2026.03.19 10:32:49 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:55 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:56 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:32:56 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LogoutServlet.java. Using fallback presentation compiler.
+2026.03.19 10:40:49 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+2026.03.19 10:40:51 WARN  no build target for: C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java
+Mar 19, 2026 10:40:51 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+Mar 19, 2026 10:40:51 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 33
+Mar 19, 2026 10:40:51 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+Mar 19, 2026 10:40:51 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
+Mar 19, 2026 10:40:52 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+2026.03.19 10:40:51 INFO  no build target found for C:\xampp\tomcat\webapps\dbbus\WEB-INF\classes\LoginServlet.java. Using fallback presentation compiler.
